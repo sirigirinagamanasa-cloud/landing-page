@@ -15,10 +15,6 @@ A simple and responsive landing page built using HTML and CSS.
 - HTML5
 - CSS3
 
-## Live Demo
-
-https://sirigirimanasa-cloud.github.io/landing-page/
-
 ## Author
 
 Manasa
